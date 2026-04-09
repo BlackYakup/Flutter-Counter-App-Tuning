@@ -1,3 +1,4 @@
+import 'package:counter_app/custom_elevated_button.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -50,58 +51,46 @@ class _MyHomePageState extends State<MyHomePage> {
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.blue,
-                  ),
-                  onPressed: _plusEins, 
-                  child: const Text("+1")
+                CustomElevatedButton(
+                  onPressed: _plusEins,
+                  bgColor: Colors.white,
+                  fgColor: Colors.blue,
+                  label: "+1"
                 ),
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.red,
-                  ),
-                  onPressed: _minusEins, 
-                  child: const Text("-1")
+                CustomElevatedButton(
+                  onPressed: _minusEins,
+                  bgColor: Colors.white,
+                  fgColor: Colors.red,
+                  label: "-1"
                 ),
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.green,
-                  ),
-                  onPressed: _plusZwei, 
-                  child: const Text("+2")
+                CustomElevatedButton(
+                  onPressed: _plusZwei,
+                  bgColor: Colors.white,
+                  fgColor: Colors.green,
+                  label: "+2"
                 ),
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.orange,
-                  ),
-                  onPressed: _minusZwei, 
-                  child: const Text("-2")
+                CustomElevatedButton(
+                  onPressed: _minusZwei,
+                  bgColor: Colors.white,
+                  fgColor: Colors.orange,
+                  label: "-2"
                 ),
               ],
             ),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.deepPurple,
-                    foregroundColor: Colors.white,
-                  ),
-                  onPressed: _counterVerdoppeln, 
-                  child: const Text("Verdoppeln"),
+                CustomElevatedButton(
+                  onPressed: _counterVerdoppeln,
+                  bgColor: Colors.deepPurple,
+                  fgColor: Colors.white,
+                  label: "Verdoppeln"
                 ),
-                ElevatedButton(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.deepPurple,
-                    foregroundColor: Colors.white,
-                  ),
-                  onPressed: _counterHalbieren, 
-                  child: const Text("Halbieren")
+                CustomElevatedButton(
+                  onPressed: _counterHalbieren,
+                  bgColor: Colors.deepPurple,
+                  fgColor: Colors.white,
+                  label: "Halbieren"
                 ),
               ],
             )
@@ -143,7 +132,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
   void _counterHalbieren() {
     setState(() {
-      _counter = _counter ~/ 2;
+      _counter ~/= 2;
     });
   }
 }
